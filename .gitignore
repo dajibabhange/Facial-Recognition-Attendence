@@ -1,0 +1,13 @@
+.env
+backend/.env
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+backend/data/*.db
+dataset/known_faces/*
+!dataset/known_faces/.gitkeep
+attendance/*.csv
+!attendance/.gitkeep
+*.log
